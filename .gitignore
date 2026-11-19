@@ -1,0 +1,9 @@
+# Dataset and generated outputs (too large for the repository)
+*.zip
+prepared_v2/
+results_supervised/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
